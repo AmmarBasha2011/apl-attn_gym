@@ -1,20 +1,20 @@
 {
-  "name": "attn_gym",
-  "package": "attn_gym",
-  "version": "1.0.0",
-  "title": "مكتبة attn_gym — مكتبة attn_gym للغة APL للغة APL",
-  "description": "مكتبة attn_gym للغة APL. كلمات عربية للغة APL تلف حزمة attn_gym.",
-  "entry": "attn_gym_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "attn_gym"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "attn_gym"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-attn_gym"
+ "name": "attn_gym",
+ "package": "attn_gym",
+ "version": "1.0.0",
+ "title": "مكتبة attn_gym للغة APL",
+ "description": "مكتبة attn_gym للغة APL. كلمات عربية للغة APL تلف حزمة attn_gym.",
+ "entry": "attn_gym_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "attn_gym"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "attn_gym"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-attn_gym"
 }
